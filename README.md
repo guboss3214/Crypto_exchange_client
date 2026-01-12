@@ -1,5 +1,14 @@
 # 📄 Frontend — Advanced Trading Terminal
 
+## 🚀 Live Demo
+
+**CLIENT:** [https://crypto-exchange-client-psi.vercel.app/](https://crypto-exchange-client-psi.vercel.app/)  
+**SERVER:**[https://crypto-exchange-back-1.onrender.com](https://crypto-exchange-back-1.onrender.com)
+
+**Backend Source Code (GitHub):** [https://github.com/guboss3214/Crypto_exchange-back](https://github.com/guboss3214/Crypto_exchange-back)
+
+_Note: The backend is hosted on a free tier and may take 30-60 seconds to spin up on the first request._
+
 ## Professional Crypto Trading Interface & Matching Engine Simulator
 
 A high-fidelity trading terminal simulation featuring a **real-time client-side Matching Engine**, advanced **orderbook analytics**, and deep integration with **live market data**.
