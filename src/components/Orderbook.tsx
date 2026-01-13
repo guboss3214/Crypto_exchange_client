@@ -13,7 +13,7 @@ const Orderbook = ({ asks, slug }: OrderbookProps) => (
         <span>Price (USDT)</span>
         <span>Amount ({slug})</span>
       </div>
-      {asks?.map((ask, i) => (
+      {asks?.slice(0, 5).map((ask, i) => (
         <div
           key={i}
           className="flex justify-between text-sm hover:bg-white/5 transition px-1"
